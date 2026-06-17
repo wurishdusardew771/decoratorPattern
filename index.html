@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>حسابات فري فاير للبيع</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com "></script>
+  <style>
+    /* تعديلات إضافية */
+    .account-card {
+      margin-bottom: 16px;
+      padding: 16px;
+      background-color: #1a1a1a;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .account-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .account-details {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .account-actions {
+      margin-top: 16px;
+    }
+
+    .purchase-button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(to right, #2ecc71, #3498db);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .purchase-button:hover {
+      background: linear-gradient(to right, #27ae60, #2980b9);
+    }
+
+    .likes-comments {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .likes-comments svg {
+      width: 20px;
+      height: 20px;
+      fill: #f1c40f;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen font-sans">
+
+<!-- Header -->
+<header class="bg-gray-800 shadow-md sticky top-0 z-10 px-4 py-2">
+  <div class="flex justify-between items-center">
+    <button class="text-red-500 hover:text-red-700">خروج</button>
+    <div class="flex items-center space-x-2">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 20 20" fill="currentColor">
+        <path d="M12 10a2 2 0 11-4 0 2 2 0 014 0z" />
+        <path d="M8 9a3 3 0 100-6 3 3 0 000 6zm8 8a3 3 0 100-6 3 3 0 000 6zm-9.39 2H9a1 1 0 01-1-1v-4a1 1 0 011-1h.39l.71-.71A1 1 0 009 6.59V5a1 1 0 011-1h4a1 1 0 011 1v2.59l.71-.71z" />
+      </svg>
+      <input
+        type="text"
+        placeholder="حسابات فري فاير"
+        class="px-4 py-2 rounded-lg bg-gray-700 text-white focus:outline-none"
+      />
+      <button class="px-4 py-2 bg-blue-600 text-white rounded-lg">En</button>
+    </div>
+  </div>
+</header>
+
+<!-- Content -->
+<main class="container mx-auto px-4 pb-20 pt-10">
+  <h2 class="text-2xl font-bold mb-4 text-center">حسابات فري فاير للبيع</h2>
+
+  <!-- Account Card 1 -->
+  <div class="account-card">
+    <div class="account-details">
+      <div class="likes-comments">
+        <div class="flex items-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M2 10a8 8 0 018-8v8h8a8 8 0 11-16 0z" />
+            <path d="M12 2.252A8.014 8.014 0 0117.748 8H12V2.252z" />
+          </svg>
+          <span>4</span>
+        </div>
+        <div class="flex items-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M2 5a2 2 0 012-2h8a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V5zm11 1h-6v8h6V6zM5 17H3v-2h2v2zm0-3H3v-2h2v2zm4 0h-6v-2h6v2zm0-3h-6V8h6v2zm6 8h-6v-2h6v2zm0-3h-6v-2h6v2z" />
+          </svg>
+          <span>0</span>
+        </div>
+      </div>
+      <div>
+        <h3 class="text-xl font-bold">ŴÃŇŜĮĹŜŜ</h3>
+        <p class="text-sm text-gray-400">ID: 8470274</p>
+        <p class="text-sm text-gray-400">Level: 25</p>
+        <p class="text-green-400 text-xl mt-2">1300 ₪</p>
+        <p class="text-sm text-gray-500">أول أمس</p>
+      </div>
+    </div>
+    <div class="account-actions">
+      <button onclick="window.location.href='https://www.instagram.com/leder_shop99?igsh=dGI2M3UxM2FtcXp6'"
+        class="purchase-button">
+        شراء الحساب
+      </button>
+    </div>
+  </div>
+
+  <!-- Account Card 2 -->
+  <div class="account-card">
+    <div class="account-details">
+      <div class="likes-comments">
+        <div class="flex items-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M2 10a8 8 0 018-8v8h8a8 8 0 11-16 0z" />
+            <path d="M12 2.252A8.014 8.014 0 0117.748 8H12V2.252z" />
+          </svg>
+          <span>0</span>
+        </div>
+        <div class="flex items-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M2 5a2 2 0 012-2h8a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V5zm11 1h-6v8h6V6zM5 17H3v-2h2v2zm0-3H3v-2h2v2zm4 0h-6v-2h6v2zm0-3h-6V8h6v2zm6 8h-6v-2h6v2zm0-3h-6v-2h6v2z" />
+          </svg>
+          <span>2</span>
+        </div>
+      </div>
+      <div>
+        <h3 class="text-xl font-bold">FreeFireUser</h3>
+        <p class="text-sm text-gray-400">ID: mujtaba7268</p>
+        <p class="text-sm text-gray-400">Level: 20</p>
+        <p class="text-green-400 text-xl mt-2">500 ₪</p>
+        <p class="text-sm text-gray-500">قبل أسبوعين</p>
+      </div>
+    </div>
+    <div class="account-actions">
+      <button onclick="alert('Coming soon')"
+        class="purchase-button">
+        شراء الحساب
+      </button>
+    </div>
+  </div>
+
+  <!-- يمكنك تكرار البطاقات بنفس الشكل -->
+
+</main>
+
+<!-- Footer Navigation -->
+<footer class="bg-gray-800 shadow-md fixed bottom-0 w-full">
+  <div class="container mx-auto px-4 py-2 flex justify-around items-center">
+
+    <!-- زر الإشعارات -->
+    <button onclick="alert('Coming soon')" class="flex flex-col items-center space-y-1">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-400" viewBox="0 0 20 20" fill="currentColor">
+        <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8l2 2h1a2 2 0 010 4h-1l-2 2V18a2 2 0 01-2-2h-6a2 2 0 01-2-2V8z" />
+        <path d="M8 12a1 1 0 100 2h4a1 1 0 100-2H8z" />
+      </svg>
+      <span>الإشعارات</span>
+    </button>
+
+    <!-- زر إضافة عرض -->
+    <button onclick="alert('Coming soon: Add Account Page')" class="flex flex-col items-center space-y-1 bg-blue-500 text-white rounded-full p-3 shadow-lg">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 20 20" fill="currentColor">
+        <path d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" />
+      </svg>
+      <span>إضافة عرض</span>
+    </button>
+
+    <!-- زر الرئيسية -->
+    <button class="flex flex-col items-center space-y-1 text-blue-400">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 20 20" fill="currentColor">
+        <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" />
+      </svg>
+      <span>الرئيسية</span>
+    </button>
+
+  </div>
+</footer>
+
+</body>
+</html>
